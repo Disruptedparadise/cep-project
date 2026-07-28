@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="myScheme — Discover, check eligibility, and apply for 4,770+ government schemes across India. AI-powered search, personalized recommendations, and one-click applications.">
+  <meta name="keywords" content="government schemes, India, eligibility, scholarships, subsidies, benefits, myScheme">
+  <title>myScheme — Discover Government Schemes for You</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/homepage.css">
+
+  <!-- Favicon (inline SVG data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' fill='%23FF6B35' width='100' height='100'/><text x='50' y='68' text-anchor='middle' fill='white' font-family='sans-serif' font-size='52' font-weight='bold'>m</text></svg>">
+</head>
+<body>
+
+  <!-- TOP INFO BAR -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>🇮🇳 An Official Government of India Initiative</span>
+        <a href="#">Screen Reader Access</a>
+      </div>
+      <div class="top-bar-right">
+        <div class="a11y-controls">
+          <button class="a11y-btn" id="fontDecrease" aria-label="Decrease font size">A-</button>
+          <button class="a11y-btn" id="fontDefault" aria-label="Default font size">A</button>
+          <button class="a11y-btn" id="fontIncrease" aria-label="Increase font size">A+</button>
+          <button class="a11y-btn" id="contrastToggle" aria-label="Toggle high contrast">◐</button>
+        </div>
+        <select class="lang-selector" id="langSelector" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="mr">मराठी</option>
+          <option value="ta">தமிழ்</option>
+          <option value="gu">ગુજરાતી</option>
+          <option value="kn">ಕನ್ನಡ</option>
+          <option value="bn">বাংলা</option>
+          <option value="te">తెలుగు</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- MAIN NAVIGATION -->
+  <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">m</div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-title">myScheme</span>
+          <span class="nav-logo-subtitle">Government of India</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html" data-i18n="nav_home">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="about.html" data-i18n="nav_about">About Us</a>
+        </li>
+        <li class="nav-item">
+          <span class="nav-link" tabindex="0">
+            Schemes <span class="nav-arrow">▾</span>
+          </span>
+          <div class="mega-menu">
+            <div class="mega-menu-grid">
+              <a href="search.html" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#EEF2FF;color:#6366F1;">🔍</div>
+                <div class="mega-menu-content">
+                  <h4>Browse All Schemes</h4>
+                  <p>Search 4,770+ government schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=social-welfare" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#F3E8FF;color:#8B5CF6;">👥</div>
+                <div class="mega-menu-content">
+                  <h4>Social Welfare & Empowerment</h4>
+                  <p>1,453 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=education" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#EDE9FE;color:#6366F1;">🎓</div>
+                <div class="mega-menu-content">
+                  <h4>Education & Learning</h4>
+                  <p>1,110 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=agriculture" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#ECFDF5;color:#059669;">🌾</div>
+                <div class="mega-menu-content">
+                  <h4>Agriculture & Rural</h4>
+                  <p>862 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=business" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#FFFBEB;color:#D97706;">💼</div>
+                <div class="mega-menu-content">
+                  <h4>Business & Entrepreneurship</h4>
+                  <p>772 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=women" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#F3E8FF;color:#8B5CF6;">👩</div>
+                <div class="mega-menu-content">
+                  <h4>Women & Child</h4>
+                  <p>470 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=skills-employment" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#FEF3C7;color:#F59E0B;">🎯</div>
+                <div class="mega-menu-content">
+                  <h4>Skills & Employment</h4>
+                  <p>401 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=banking-financial" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#ECFDF5;color:#059669;">🏦</div>
+                <div class="mega-menu-content">
+                  <h4>Banking & Financial</h4>
+                  <p>336 schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=healthcare" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#FCE7F3;color:#EC4899;">🏥</div>
+                <div class="mega-menu-content">
+                  <h4>Health & Wellness</h4>
+                  <p>286 schemes</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="eligibility.html">Check Eligibility</a>
+        </li>
+        <li class="nav-item">
+          <span class="nav-link" tabindex="0">
+            States <span class="nav-arrow">▾</span>
+          </span>
+          <div class="mega-menu" style="min-width:400px;">
+            <div class="mega-menu-grid">
+              <a href="search.html?state=mh" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Maharashtra</h4><p>426 schemes</p></div>
+              </a>
+              <a href="search.html?state=up" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Uttar Pradesh</h4><p>389 schemes</p></div>
+              </a>
+              <a href="search.html?state=ka" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Karnataka</h4><p>312 schemes</p></div>
+              </a>
+              <a href="search.html?state=tn" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Tamil Nadu</h4><p>298 schemes</p></div>
+              </a>
+              <a href="search.html?state=rj" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Rajasthan</h4><p>276 schemes</p></div>
+              </a>
+              <a href="search.html?state=gj" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Gujarat</h4><p>264 schemes</p></div>
+              </a>
+            </div>
+            <div style="padding-top:var(--space-4);border-top:1px solid var(--color-gray-100);margin-top:var(--space-4);">
+              <a href="search.html" class="nav-link" style="color:var(--color-primary);font-size:var(--text-sm);">View all 36 States & UTs →</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Support</a>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="nav-search-btn" id="navSearchBtn" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">
+          <span>👤</span> Sign In
+        </a>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          4,770+ Schemes Active Now
+        </div>
+
+        <h1>
+          Discover <span class="highlight">Government Schemes</span><br>
+          Made for <span class="highlight-green">You</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          AI-powered search to find, check eligibility, and apply for government 
+          schemes — scholarships, subsidies, pensions, and more — in minutes, not hours.
+        </p>
+
+        <div class="hero-search">
+          <div class="search-wrapper" id="heroSearch">
+            <div class="search-icon">🔍</div>
+            <input 
+              type="text" 
+              class="search-input" 
+              id="heroSearchInput"
+              placeholder="Search schemes or ask: "scholarships for engineering students""
+              aria-label="Search government schemes"
+              autocomplete="off"
+            >
+            <div class="search-mode-toggle">
+              <button class="search-mode-btn active" data-mode="smart">✨ Smart</button>
+              <button class="search-mode-btn" data-mode="keyword">🔤 Keyword</button>
+            </div>
+            <button class="voice-search-btn" id="voiceSearchBtn" aria-label="Voice search">
+              🎤
+            </button>
+            <button class="search-submit" onclick="window.location.href='search.html'">Search</button>
+          </div>
+
+          <div class="search-suggestions">
+            <span class="search-suggestion" data-query="PM Kisan Samman Nidhi">🌾 PM Kisan</span>
+            <span class="search-suggestion" data-query="Ayushman Bharat health insurance">🏥 Ayushman Bharat</span>
+            <span class="search-suggestion" data-query="scholarships for students">🎓 Scholarships</span>
+            <span class="search-suggestion" data-query="home loan subsidy">🏠 Home Loans</span>
+            <span class="search-suggestion" data-query="startup funding for new business">💼 Startup Funding</span>
+            <span class="search-suggestion" data-query="senior citizen pension">👴 Pensions</span>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="4770">0</div>
+            <div class="hero-stat-label">Active Schemes</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="52">0</div>
+            <div class="hero-stat-label">Ministries</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="36">0</div>
+            <div class="hero-stat-label">States & UTs</div>
+          </div>
+          <div class="hero-stat">
+            <div class="hero-stat-value" data-count="28" data-suffix="Cr+">0</div>
+            <div class="hero-stat-label">Beneficiaries</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip">
+    <div class="container">
+      <div class="trust-strip-title">Powered by Official Government Data</div>
+      <div class="trust-strip-logos">
+        <div class="trust-logo">
+          <div class="trust-logo-icon">🏛️</div>
+          <span>MeitY</span>
+        </div>
+        <div class="trust-logo">
+          <div class="trust-logo-icon">🔐</div>
+          <span>DigiLocker</span>
+        </div>
+        <div class="trust-logo">
+          <div class="trust-logo-icon">🆔</div>
+          <span>MeriPehchaan</span>
+        </div>
+        <div class="trust-logo">
+          <div class="trust-logo-icon">📊</div>
+          <span>Data.gov.in</span>
+        </div>
+        <div class="trust-logo">
+          <div class="trust-logo-icon">🏦</div>
+          <span>UMANG</span>
+        </div>
+        <div class="trust-logo">
+          <div class="trust-logo-icon">📱</div>
+          <span>Aadhaar</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ELIGIBILITY CTA -->
+  <section class="eligibility-cta reveal">
+    <div class="container">
+      <div class="eligibility-card">
+        <div class="eligibility-card-content">
+          <h3>Not sure which schemes you qualify for?</h3>
+          <p>Answer 5 simple questions and our AI engine will find every scheme you're eligible for — personalized to your profile.</p>
+          <a href="eligibility.html" class="btn btn-primary btn-lg">Find My Schemes →</a>
+          <div class="eligibility-steps">
+            <div class="eligibility-step">
+              <span class="eligibility-step-num">1</span>
+              <span>Your State</span>
+            </div>
+            <div class="eligibility-step">
+              <span class="eligibility-step-num">2</span>
+              <span>Basic Info</span>
+            </div>
+            <div class="eligibility-step">
+              <span class="eligibility-step-num">3</span>
+              <span>Income</span>
+            </div>
+            <div class="eligibility-step">
+              <span class="eligibility-step-num">4</span>
+              <span>Get Results</span>
+            </div>
+          </div>
+        </div>
+        <div class="eligibility-card-visual">
+          <div class="eligibility-illustration">🎯</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section reveal" id="categories">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">📂 Browse by Category</div>
+        <h2>Explore Schemes by Category</h2>
+        <p>Find the right scheme from 15 key sectors — social welfare, education, agriculture, business, healthcare, skills, and more.</p>
+      </div>
+
+      <div class="category-grid">
+        <a href="search.html?cat=social-welfare" class="category-card" style="--cat-color: #8B5CF6;">
+          <div class="category-icon" style="background:#F3E8FF;color:#8B5CF6;">👥</div>
+          <h4>Social Welfare & Empowerment</h4>
+          <span class="scheme-count">1,453 Schemes</span>
+        </a>
+        <a href="search.html?cat=education" class="category-card" style="--cat-color: var(--cat-education);">
+          <div class="category-icon" style="background:#EEF2FF;color:var(--cat-education);">🎓</div>
+          <h4>Education & Learning</h4>
+          <span class="scheme-count">1,110 Schemes</span>
+        </a>
+        <a href="search.html?cat=agriculture" class="category-card" style="--cat-color: var(--cat-agriculture);">
+          <div class="category-icon" style="background:#ECFDF5;color:var(--cat-agriculture);">🌾</div>
+          <h4>Agriculture, Rural & Environment</h4>
+          <span class="scheme-count">862 Schemes</span>
+        </a>
+        <a href="search.html?cat=business" class="category-card" style="--cat-color: var(--cat-business);">
+          <div class="category-icon" style="background:#FFFBEB;color:var(--cat-business);">💼</div>
+          <h4>Business & Entrepreneurship</h4>
+          <span class="scheme-count">772 Schemes</span>
+        </a>
+        <a href="search.html?cat=women" class="category-card" style="--cat-color: var(--cat-women);">
+          <div class="category-icon" style="background:#FCE7F3;color:var(--cat-women);">👩</div>
+          <h4>Women and Child</h4>
+          <span class="scheme-count">470 Schemes</span>
+        </a>
+        <a href="search.html?cat=skills-employment" class="category-card" style="--cat-color: #F59E0B;">
+          <div class="category-icon" style="background:#FEF3C7;color:#F59E0B;">🎯</div>
+          <h4>Skills & Employment</h4>
+          <span class="scheme-count">401 Schemes</span>
+        </a>
+        <a href="search.html?cat=banking-financial" class="category-card" style="--cat-color: #059669;">
+          <div class="category-icon" style="background:#ECFDF5;color:#059669;">🏦</div>
+          <h4>Banking, Financial Services & Insurance</h4>
+          <span class="scheme-count">336 Schemes</span>
+        </a>
+        <a href="search.html?cat=healthcare" class="category-card" style="--cat-color: var(--cat-healthcare);">
+          <div class="category-icon" style="background:#FCE7F3;color:var(--cat-healthcare);">🏥</div>
+          <h4>Health & Wellness</h4>
+          <span class="scheme-count">286 Schemes</span>
+        </a>
+        <a href="search.html?cat=sports-culture" class="category-card" style="--cat-color: #EC4899;">
+          <div class="category-icon" style="background:#FCE7F3;color:#EC4899;">🎭</div>
+          <h4>Sports & Culture</h4>
+          <span class="scheme-count">278 Schemes</span>
+        </a>
+        <a href="search.html?cat=housing" class="category-card" style="--cat-color: var(--cat-housing);">
+          <div class="category-icon" style="background:#FFF7ED;color:var(--cat-housing);">🏠</div>
+          <h4>Housing & Shelter</h4>
+          <span class="scheme-count">136 Schemes</span>
+        </a>
+        <a href="search.html?cat=science-it" class="category-card" style="--cat-color: #06B6D4;">
+          <div class="category-icon" style="background:#CFFAFE;color:#06B6D4;">💻</div>
+          <h4>Science, IT & Communications</h4>
+          <span class="scheme-count">121 Schemes</span>
+        </a>
+        <a href="search.html?cat=transport-infrastructure" class="category-card" style="--cat-color: #3B82F6;">
+          <div class="category-icon" style="background:#EFF6FF;color:#3B82F6;">🚗</div>
+          <h4>Transport & Infrastructure</h4>
+          <span class="scheme-count">104 Schemes</span>
+        </a>
+        <a href="search.html?cat=travel-tourism" class="category-card" style="--cat-color: #EF4444;">
+          <div class="category-icon" style="background:#FEF2F2;color:#EF4444;">✈️</div>
+          <h4>Travel & Tourism</h4>
+          <span class="scheme-count">96 Schemes</span>
+        </a>
+        <a href="search.html?cat=utility-sanitation" class="category-card" style="--cat-color: #14B8A6;">
+          <div class="category-icon" style="background:#CCFBF1;color:#14B8A6;">💧</div>
+          <h4>Utility & Sanitation</h4>
+          <span class="scheme-count">58 Schemes</span>
+        </a>
+        <a href="search.html?cat=public-safety" class="category-card" style="--cat-color: #7C3AED;">
+          <div class="category-icon" style="background:#F3E8FF;color:#7C3AED;">🚨</div>
+          <h4>Public Safety, Law & Justice</h4>
+          <span class="scheme-count">34 Schemes</span>
+        </a>
+        <a href="search.html" class="category-card" style="--cat-color: var(--color-gray-500);">
+          <div class="category-icon" style="background:var(--color-gray-100);color:var(--color-gray-500);">📋</div>
+          <h4>View All Categories</h4>
+          <span class="scheme-count">4,770+ Schemes</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR SCHEMES -->
+  <section class="popular-section reveal" id="popular">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">🔥 Trending Now</div>
+        <h2>Popular Government Schemes</h2>
+        <p>The most-searched and most-applied-for schemes this month across India.</p>
+      </div>
+
+      <div class="scheme-cards" id="schemeCards">
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👥</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark scheme">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Stand-Up India</h3>
+            <p class="scheme-summary">A scheme for financing SC/ST and Women Entrepreneurs by facilitating bank loans for setting up greenfield projects in manufacturing, services, trading sectors and activities allied to agriculture.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Business & Entrepreneurship</span>
+              <span class="chip">Finance</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 For Entrepreneurs</span>
+              <span class="scheme-card-meta-item">⭐ 4.6</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FCE7F3;color:#EC4899;">🏥</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark scheme">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Pradhan Mantri Suraksha Bima Yojana</h3>
+            <p class="scheme-summary">An Accident Insurance Scheme offering accidental death and disability cover for bank account holders. Provides protection against death or disability on account of an accident.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Insurance</span>
+              <span class="chip">Banking & Financial Services</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 All Bank Holders</span>
+              <span class="scheme-card-meta-item">⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#EEF2FF;color:#6366F1;">📚</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Tribal Affairs</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark scheme">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Post Matric Scholarship for Scheduled Tribe Students</h3>
+            <p class="scheme-summary">A centrally sponsored scheme for ST students pursuing higher education starting from class XI to Post Graduation courses in India with financial assistance.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Education & Learning</span>
+              <span class="chip">Scholarship</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 ST Students</span>
+              <span class="scheme-card-meta-item">⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👩</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Min. of Women & Child Dev.</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark saved" aria-label="Bookmark scheme">♥</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Financial Assistance for Marriage of Daughters</h3>
+            <p class="scheme-summary">A welfare scheme providing financial assistance to poor widows for performing marriage of their daughters and to guardians of orphan girls.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Women and Child</span>
+              <span class="chip">Social Welfare</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 Widows & Orphans</span>
+              <span class="scheme-card-meta-item">⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FEF3C7;color:#F59E0B;">🎯</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Skill Dev.</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark scheme">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Skilled Youth Startup Scheme</h3>
+            <p class="scheme-summary">A scheme for educated unemployed youth in Sikkim to set up enterprises through loans with back-ended financial subsidy assistance and skill-based training.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Skills & Employment</span>
+              <span class="chip">StartUp</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 Unemployed Youth</span>
+              <span class="scheme-card-meta-item">⭐ 4.3</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <a href="scheme-detail.html" class="scheme-card">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">👴</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Department of Social Justice</div>
+                <div class="ministry-dept">Government of Haryana</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark scheme">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Old Age Samman Allowance</h3>
+            <p class="scheme-summary">A social security scheme providing a pension of ₹3,000/month to senior citizens (60+ years) who are unable to sustain themselves with their own resources in Haryana.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">
+                <span>✓</span> Verified
+              </span>
+              <span class="chip">Social Welfare</span>
+              <span class="chip">Senior Citizen</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span class="scheme-card-meta-item">👥 Senior Citizens</span>
+              <span class="scheme-card-meta-item">⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="text-center" style="margin-top:var(--space-8);">
+        <a href="search.html" class="btn btn-secondary btn-lg">Browse All 4,770+ Schemes →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">🚀 Simple Process</div>
+        <h2>How myScheme Works</h2>
+        <p>From discovery to application — in four simple steps.</p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <h4>Search or Answer Questions</h4>
+          <p>Use AI search or our eligibility wizard — just tell us about yourself.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <h4>Get Matched Schemes</h4>
+          <p>AI matches your profile against 3,500+ schemes to find what fits.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <h4>Check Documents</h4>
+          <p>AI document checker tells you exactly what's needed — no guesswork.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">4</div>
+          <h4>Apply & Track</h4>
+          <p>Apply online, track your status, and get deadline reminders.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATES SECTION -->
+  <section class="states-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">📍 State-Wise Schemes</div>
+        <h2>Find Schemes by State</h2>
+        <p>Every state has unique schemes — find what's available where you live.</p>
+      </div>
+
+      <div class="states-grid">
+        <a href="search.html?state=ap" class="state-chip">Andhra Pradesh <span class="state-count">234</span></a>
+        <a href="search.html?state=ar" class="state-chip">Arunachal Pradesh <span class="state-count">89</span></a>
+        <a href="search.html?state=as" class="state-chip">Assam <span class="state-count">156</span></a>
+        <a href="search.html?state=br" class="state-chip">Bihar <span class="state-count">198</span></a>
+        <a href="search.html?state=ct" class="state-chip">Chhattisgarh <span class="state-count">167</span></a>
+        <a href="search.html?state=goa" class="state-chip">Goa <span class="state-count">112</span></a>
+        <a href="search.html?state=gj" class="state-chip">Gujarat <span class="state-count">264</span></a>
+        <a href="search.html?state=hr" class="state-chip">Haryana <span class="state-count">189</span></a>
+        <a href="search.html?state=hp" class="state-chip">Himachal Pradesh <span class="state-count">134</span></a>
+        <a href="search.html?state=jk" class="state-chip">Jammu & Kashmir <span class="state-count">98</span></a>
+        <a href="search.html?state=jh" class="state-chip">Jharkhand <span class="state-count">145</span></a>
+        <a href="search.html?state=ka" class="state-chip">Karnataka <span class="state-count">312</span></a>
+        <a href="search.html?state=ke" class="state-chip">Kerala <span class="state-count">245</span></a>
+        <a href="search.html?state=mp" class="state-chip">Madhya Pradesh <span class="state-count">256</span></a>
+        <a href="search.html?state=mh" class="state-chip">Maharashtra <span class="state-count">426</span></a>
+        <a href="search.html?state=mn" class="state-chip">Manipur <span class="state-count">76</span></a>
+        <a href="search.html?state=ml" class="state-chip">Meghalaya <span class="state-count">82</span></a>
+        <a href="search.html?state=or" class="state-chip">Odisha <span class="state-count">198</span></a>
+        <a href="search.html?state=pb" class="state-chip">Punjab <span class="state-count">176</span></a>
+        <a href="search.html?state=rj" class="state-chip">Rajasthan <span class="state-count">276</span></a>
+        <a href="search.html?state=tn" class="state-chip">Tamil Nadu <span class="state-count">298</span></a>
+        <a href="search.html?state=ts" class="state-chip">Telangana <span class="state-count">187</span></a>
+        <a href="search.html?state=up" class="state-chip">Uttar Pradesh <span class="state-count">389</span></a>
+        <a href="search.html?state=wb" class="state-chip">West Bengal <span class="state-count">267</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">💬 Success Stories</div>
+        <h2>What Citizens Say</h2>
+        <p>Real stories from real beneficiaries who found the right schemes.</p>
+      </div>
+
+      <div class="testimonial-grid">
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"I had no idea I was eligible for 7 different schemes! The eligibility wizard found them all in 2 minutes. Already received my first PM-KISAN installment."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RK</div>
+            <div class="testimonial-author-info">
+              <div class="author-name">Ramesh Kumar</div>
+              <div class="author-location">Farmer, Uttar Pradesh</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"As a first-generation college student, I found 3 scholarship schemes I didn't know existed. The document checklist made the application so easy."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">PS</div>
+            <div class="testimonial-author-info">
+              <div class="author-name">Priya Sharma</div>
+              <div class="author-location">Student, Maharashtra</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">"Got my MUDRA loan approved in 15 days after finding it on myScheme. The step-by-step guide was exactly what I needed for my tailoring business."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">FM</div>
+            <div class="testimonial-author-info">
+              <div class="author-name">Fatima Begum</div>
+              <div class="author-location">Entrepreneur, Tamil Nadu</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq-section reveal" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">❓ Common Questions</div>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-grid">
+        <div class="faq-item open">
+          <button class="faq-question">
+            What is myScheme?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            myScheme is a one-stop platform by the Government of India that helps citizens discover, check eligibility, and apply for 3,500+ government schemes — including scholarships, subsidies, pensions, insurance, and more. Our AI-powered engine matches your profile to the right schemes in minutes.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is myScheme free to use?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            Yes! myScheme is completely free. It is an official Government of India initiative and does not charge any fees for scheme discovery, eligibility checks, or application guidance.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            How does the AI eligibility check work?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            Our AI engine asks you a few simple questions (state, age, occupation, income) and matches your answers against the structured eligibility rules of 3,500+ schemes. It uses natural language understanding to handle edge cases and explains why each scheme matched or didn't match your profile.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Is my personal data safe?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            Absolutely. myScheme follows strict government data security guidelines. Your data is encrypted, stored in government-approved cloud infrastructure, and never shared with third parties.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I apply for schemes directly on myScheme?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            For many schemes, you can begin the application directly on myScheme. For others, we provide a direct link to the official application portal along with a complete step-by-step guide.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            What languages does myScheme support?
+            <span class="faq-toggle">+</span>
+          </button>
+          <div class="faq-answer">
+            myScheme currently supports English, Hindi, Marathi, Tamil, Gujarati, Kannada, Bengali, and Telugu — with more regional languages being added.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <div class="footer-logo-icon">m</div>
+            <span class="footer-logo-text">myScheme</span>
+          </a>
+          <p>An initiative by the Government of India to make government schemes accessible to every citizen. Powered by AI, built with trust.</p>
+          <div style="margin-top:var(--space-4);display:flex;gap:var(--space-2);">
+            <span class="badge badge-verified">✓ Official Govt. Portal</span>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="search.html">Browse Schemes</a></li>
+            <li><a href="eligibility.html">Check Eligibility</a></li>
+            <li><a href="dashboard.html">My Dashboard</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Categories</h5>
+          <ul class="footer-links">
+            <li><a href="search.html?cat=education">Education</a></li>
+            <li><a href="search.html?cat=healthcare">Healthcare</a></li>
+            <li><a href="search.html?cat=agriculture">Agriculture</a></li>
+            <li><a href="search.html?cat=business">Business & MSME</a></li>
+            <li><a href="search.html?cat=women">Women & Child</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Support</h5>
+          <ul class="footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Feedback</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 myScheme. Government of India. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="Instagram">📷</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot FAB -->
+  <button class="chatbot-fab" id="chatbotFab" aria-label="Open AI Assistant">
+    <span class="chatbot-pulse"></span>
+    💬
+  </button>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <ul class="mobile-bottom-nav-items">
+      <a href="index.html" class="mobile-bottom-nav-item active">
+        <span class="nav-icon">🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="search.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">🔍</span>
+        <span>Search</span>
+      </a>
+      <a href="eligibility.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">🎯</span>
+        <span>Eligibility</span>
+      </a>
+      <a href="dashboard.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">📊</span>
+        <span>Dashboard</span>
+      </a>
+      <a href="#" class="mobile-bottom-nav-item">
+        <span class="nav-icon">👤</span>
+        <span>Profile</span>
+      </a>
+    </ul>
+  </nav>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About myScheme — Learn about our mission to make government schemes accessible to every Indian citizen through AI-powered discovery and eligibility checks.">
+  <meta name="keywords" content="about myscheme, government schemes, mission, vision, India">
+  <title>About myScheme — Our Mission & Vision</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/about.css">
+
+  <!-- Favicon (inline SVG data URI) -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect rx='20' fill='%23FF6B35' width='100' height='100'/><text x='50' y='68' text-anchor='middle' fill='white' font-family='sans-serif' font-size='52' font-weight='bold'>m</text></svg>">
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- TOP INFO BAR -->
+  <!-- ═══════════════════════════════════════════ -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-left">
+        <span>🇮🇳 An Official Government of India Initiative</span>
+        <a href="#">Screen Reader Access</a>
+      </div>
+      <div class="top-bar-right">
+        <div class="a11y-controls">
+          <button class="a11y-btn" id="fontDecrease" aria-label="Decrease font size">A-</button>
+          <button class="a11y-btn" id="fontDefault" aria-label="Default font size">A</button>
+          <button class="a11y-btn" id="fontIncrease" aria-label="Increase font size">A+</button>
+          <button class="a11y-btn" id="contrastToggle" aria-label="Toggle high contrast">◐</button>
+        </div>
+        <select class="lang-selector" id="langSelector" aria-label="Select Language">
+          <option value="en">English</option>
+          <option value="hi">हिन्दी</option>
+          <option value="mr">मराठी</option>
+          <option value="ta">தமிழ்</option>
+          <option value="gu">ગુજરાતી</option>
+          <option value="kn">ಕನ್ನಡ</option>
+          <option value="bn">বাংলা</option>
+          <option value="te">తెలుగు</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- MAIN NAVIGATION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <nav class="main-nav" id="mainNav" role="navigation" aria-label="Main navigation">
+    <div class="nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">m</div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-title">myScheme</span>
+          <span class="nav-logo-subtitle">Government of India</span>
+        </div>
+      </a>
+
+      <!-- Nav Menu -->
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item">
+          <a class="nav-link" href="index.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="about.html">About Us</a>
+        </li>
+        <li class="nav-item">
+          <span class="nav-link" tabindex="0">
+            Schemes <span class="nav-arrow">▾</span>
+          </span>
+          <div class="mega-menu">
+            <div class="mega-menu-grid">
+              <a href="search.html" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#EEF2FF;color:#6366F1;">🔍</div>
+                <div class="mega-menu-content">
+                  <h4>Browse All Schemes</h4>
+                  <p>Search 3,500+ government schemes</p>
+                </div>
+              </a>
+              <a href="search.html?cat=education" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#EDE9FE;color:#6366F1;">🎓</div>
+                <div class="mega-menu-content">
+                  <h4>Education</h4>
+                  <p>Scholarships & learning programs</p>
+                </div>
+              </a>
+              <a href="search.html?cat=healthcare" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#FCE7F3;color:#EC4899;">🏥</div>
+                <div class="mega-menu-content">
+                  <h4>Healthcare</h4>
+                  <p>Health insurance & medical aid</p>
+                </div>
+              </a>
+              <a href="search.html?cat=agriculture" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#ECFDF5;color:#059669;">🌾</div>
+                <div class="mega-menu-content">
+                  <h4>Agriculture</h4>
+                  <p>Farm subsidies & crop insurance</p>
+                </div>
+              </a>
+              <a href="search.html?cat=business" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#FFFBEB;color:#D97706;">💼</div>
+                <div class="mega-menu-content">
+                  <h4>Business & MSME</h4>
+                  <p>Startup funding & enterprise support</p>
+                </div>
+              </a>
+              <a href="search.html?cat=women" class="mega-menu-item">
+                <div class="mega-menu-icon" style="background:#F3E8FF;color:#8B5CF6;">👩</div>
+                <div class="mega-menu-content">
+                  <h4>Women & Child</h4>
+                  <p>Empowerment & welfare schemes</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="eligibility.html">
+            Check Eligibility
+          </a>
+        </li>
+        <li class="nav-item">
+          <span class="nav-link" tabindex="0">
+            States <span class="nav-arrow">▾</span>
+          </span>
+          <div class="mega-menu" style="min-width:400px;">
+            <div class="mega-menu-grid">
+              <a href="search.html?state=mh" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Maharashtra</h4><p>426 schemes</p></div>
+              </a>
+              <a href="search.html?state=up" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Uttar Pradesh</h4><p>389 schemes</p></div>
+              </a>
+              <a href="search.html?state=ka" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Karnataka</h4><p>312 schemes</p></div>
+              </a>
+              <a href="search.html?state=tn" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Tamil Nadu</h4><p>298 schemes</p></div>
+              </a>
+              <a href="search.html?state=rj" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Rajasthan</h4><p>276 schemes</p></div>
+              </a>
+              <a href="search.html?state=gj" class="mega-menu-item">
+                <div class="mega-menu-content"><h4>Gujarat</h4><p>264 schemes</p></div>
+              </a>
+            </div>
+            <div style="padding-top:var(--space-4);border-top:1px solid var(--color-gray-100);margin-top:var(--space-4);">
+              <a href="search.html" class="nav-link" style="color:var(--color-primary);font-size:var(--text-sm);">View all 36 States & UTs →</a>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Support</a>
+        </li>
+      </ul>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <button class="nav-search-btn" id="navSearchBtn" aria-label="Search">🔍</button>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+        <a href="dashboard.html" class="btn btn-primary btn-sm">
+          <span>👤</span> Sign In
+        </a>
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- HERO SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="about-hero">
+    <div class="container">
+      <div class="about-hero-content">
+        <h1>About myScheme</h1>
+        <p class="about-hero-subtitle">
+          myScheme is a National Platform that aims to offer one-stop search and discovery 
+          of Government schemes across India. We're making government schemes accessible, 
+          understandable, and easy to apply for every citizen.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- VISION & MISSION SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="vision-mission-section reveal">
+    <div class="container">
+      <div class="vision-mission-grid">
+        <!-- Vision -->
+        <div class="vision-mission-card">
+          <div class="vision-mission-icon" style="background:#ECFDF5;color:#059669;">👁️</div>
+          <h3>Our Vision</h3>
+          <p>Our vision is to make citizens' lives easier by ensuring they have seamless access to government schemes and benefits that can transform their futures.</p>
+        </div>
+
+        <!-- Mission -->
+        <div class="vision-mission-card">
+          <div class="vision-mission-icon" style="background:#EEF2FF;color:#6366F1;">🎯</div>
+          <h3>Our Mission</h3>
+          <p>Our mission is to streamline the government-user interface for government schemes and benefits. We aim to reduce time and effort required to find and avail a government scheme through AI-powered discovery and eligibility checking.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- KEY FEATURES SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="key-features-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>What We Offer</h2>
+        <p>Three core capabilities that make finding government schemes simple and fast.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Feature 1 -->
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#FCE7F3;color:#EC4899;">✓</div>
+          <h4>Eligibility Check</h4>
+          <p>Check your eligibility for schemes across all 15 categories using different criteria and personal attributes. Our AI engine matches your profile against 4,770+ schemes instantly.</p>
+          <a href="eligibility.html" class="feature-link">Check Your Eligibility →</a>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#FFFBEB;color:#D97706;">🔍</div>
+          <h4>Scheme Finder</h4>
+          <p>Fast and easy searching across 15 categories: Education, Agriculture, Business, Healthcare, Social Welfare, Skills, Banking, Housing, Women & Child, Sports, Science & IT, Transport, Travel, Utility, and Public Safety.</p>
+          <a href="search.html" class="feature-link">Find Schemes →</a>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card">
+          <div class="feature-icon" style="background:#EEF2FF;color:#6366F1;">📋</div>
+          <h4>Scheme in Detail</h4>
+          <p>Deep dive into detailed scheme pages with eligibility criteria, required documents, application steps, contact information, and real beneficiary reviews for informed decisions.</p>
+          <a href="search.html" class="feature-link">Browse Schemes →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- QUICK LINKS SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="quick-links-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Quick Links</h2>
+        <p>Important resources and information to help you navigate myScheme.</p>
+      </div>
+
+      <div class="quick-links-grid">
+        <a href="about.html" class="quick-link-card">
+          <div class="quick-link-icon">ℹ️</div>
+          <h4>About Us</h4>
+          <p>Learn more about myScheme and our mission</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">📞</div>
+          <h4>Contact Us</h4>
+          <p>Get in touch with our support team</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">👁️</div>
+          <h4>Screen Reader</h4>
+          <p>Accessibility tools for visually impaired users</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">♿</div>
+          <h4>Accessibility Statement</h4>
+          <p>Our commitment to inclusive digital experience</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">❓</div>
+          <h4>FAQs</h4>
+          <p>Frequently asked questions answered</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">⚠️</div>
+          <h4>Disclaimer</h4>
+          <p>Important legal information and disclaimers</p>
+        </a>
+        <a href="#" class="quick-link-card">
+          <div class="quick-link-icon">📜</div>
+          <h4>Terms & Conditions</h4>
+          <p>Terms of use for myScheme platform</p>
+        </a>
+        <a href="dashboard.html" class="quick-link-card">
+          <div class="quick-link-icon">📊</div>
+          <h4>Dashboard</h4>
+          <p>Manage your applications and saved schemes</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- USEFUL LINKS SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="useful-links-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Useful Links</h2>
+        <p>Government portals and partner platforms that complement myScheme services.</p>
+      </div>
+
+      <div class="useful-links-grid">
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">🏛️</div>
+          <h4>Digital India</h4>
+          <p>Vision for a digitally empowered India</p>
+        </a>
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">🔐</div>
+          <h4>DigiLocker</h4>
+          <p>Digital document management system</p>
+        </a>
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">📱</div>
+          <h4>UMANG</h4>
+          <p>Unified Mobile Application for Government</p>
+        </a>
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">🇮🇳</div>
+          <h4>India.gov.in</h4>
+          <p>Official portal of India</p>
+        </a>
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">💬</div>
+          <h4>MyGov</h4>
+          <p>Citizen engagement platform</p>
+        </a>
+        <a href="#" class="useful-link-card" target="_blank" rel="noopener">
+          <div class="portal-logo">📊</div>
+          <h4>Data.gov.in</h4>
+          <p>Open government data portal</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- CONTACT INFORMATION SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="contact-info-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Get in Touch</h2>
+        <p>Contact myScheme support team during business hours.</p>
+      </div>
+
+      <div class="contact-info-grid">
+        <div class="contact-info-card">
+          <div class="contact-icon">📍</div>
+          <h4>Office Address</h4>
+          <p>
+            4th Floor, NeGD<br>
+            Electronics Niketan<br>
+            6 CGO Complex<br>
+            Lodhi Road<br>
+            New Delhi - 110003, India
+          </p>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="contact-icon">✉️</div>
+          <h4>Email Address</h4>
+          <p>
+            <a href="mailto:support-myscheme@digitalindia.gov.in">
+              support-myscheme[at]digitalindia[dot]gov[dot]in
+            </a>
+          </p>
+          <p style="margin-top:var(--space-2);"><small>Average response time: 24-48 hours</small></p>
+        </div>
+
+        <div class="contact-info-card">
+          <div class="contact-icon">📞</div>
+          <h4>Helpline Number</h4>
+          <p>
+            <a href="tel:+911124303714">(011) 24303714</a>
+          </p>
+          <p style="margin-top:var(--space-2);">
+            <small>9:00 AM to 5:30 PM<br>(Monday to Friday)</small>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- ACCESSIBILITY OPTIONS SECTION -->
+  <!-- ═══════════════════════════════════════════ -->
+  <section class="accessibility-section reveal">
+    <div class="container">
+      <div class="section-header">
+        <h2>Accessibility Options</h2>
+        <p>myScheme is committed to providing an accessible digital experience for all users.</p>
+      </div>
+
+      <div class="accessibility-features">
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">A</div>
+          <h4>Font Size Control</h4>
+          <p>Adjust text size using the toolbar buttons for better readability.</p>
+        </div>
+
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">◐</div>
+          <h4>High Contrast Mode</h4>
+          <p>Enable high contrast display for improved visibility and reduced eye strain.</p>
+        </div>
+
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">🌙</div>
+          <h4>Dark Mode</h4>
+          <p>Switch to dark theme for comfortable browsing in low-light conditions.</p>
+        </div>
+
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">🎧</div>
+          <h4>Screen Reader Compatible</h4>
+          <p>Full ARIA support and semantic HTML for screen reader users.</p>
+        </div>
+
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">⌨️</div>
+          <h4>Keyboard Navigation</h4>
+          <p>Complete keyboard support for efficient navigation without a mouse.</p>
+        </div>
+
+        <div class="accessibility-feature">
+          <div class="accessibility-icon">🌐</div>
+          <h4>Multi-Language Support</h4>
+          <p>Access content in 8 Indian languages for your convenience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════ -->
+  <!-- FOOTER -->
+  <!-- ═══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <div class="footer-logo-icon">m</div>
+            <span class="footer-logo-text">myScheme</span>
+          </a>
+          <p>An initiative by the Government of India to make government schemes accessible to every citizen. Powered by AI, built with trust.</p>
+          <div style="margin-top:var(--space-4);display:flex;gap:var(--space-2);">
+            <span class="badge badge-verified">✓ Official Govt. Portal</span>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="search.html">Browse Schemes</a></li>
+            <li><a href="eligibility.html">Check Eligibility</a></li>
+            <li><a href="dashboard.html">My Dashboard</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Categories</h5>
+          <ul class="footer-links">
+            <li><a href="search.html?cat=education">Education</a></li>
+            <li><a href="search.html?cat=healthcare">Healthcare</a></li>
+            <li><a href="search.html?cat=agriculture">Agriculture</a></li>
+            <li><a href="search.html?cat=business">Business & MSME</a></li>
+            <li><a href="search.html?cat=women">Women & Child</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h5>Support</h5>
+          <ul class="footer-links">
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Accessibility</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 myScheme. Government of India. All rights reserved. | Last Updated: 01/07/2026 | v-3.1.10</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">𝕏</a>
+          <a href="#" aria-label="Facebook">f</a>
+          <a href="#" aria-label="YouTube">▶</a>
+          <a href="#" aria-label="Instagram">📷</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chatbot FAB -->
+  <button class="chatbot-fab" id="chatbotFab" aria-label="Open AI Assistant">
+    <span class="chatbot-pulse"></span>
+    💬
+  </button>
+
+  <!-- Mobile Bottom Nav -->
+  <nav class="mobile-bottom-nav" aria-label="Mobile navigation">
+    <ul class="mobile-bottom-nav-items">
+      <a href="index.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="about.html" class="mobile-bottom-nav-item active">
+        <span class="nav-icon">ℹ️</span>
+        <span>About</span>
+      </a>
+      <a href="search.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">🔍</span>
+        <span>Search</span>
+      </a>
+      <a href="eligibility.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">🎯</span>
+        <span>Eligibility</span>
+      </a>
+      <a href="dashboard.html" class="mobile-bottom-nav-item">
+        <span class="nav-icon">📊</span>
+        <span>Dashboard</span>
+      </a>
+    </ul>
+  </nav>
+
+  <!-- JavaScript -->
+  <script src="js/app.js"></script>
+</body>
+</html>

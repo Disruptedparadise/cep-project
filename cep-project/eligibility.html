@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Check Eligibility — myScheme</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/eligibility.css">
+</head>
+<body>
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">m</div>
+        <div class="nav-logo-text"><span class="nav-logo-title">myScheme</span></div>
+      </a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="eligibility.html">Eligibility</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="eligibility-page">
+    <div class="container">
+      
+      <!-- WIZARD -->
+      <div class="wizard-container" id="eligibilityWizard">
+        <div class="wizard-header">
+          <h2>Find Schemes You Qualify For</h2>
+          <p>Answer a few questions to get personalized matches.</p>
+        </div>
+        <div class="wizard-progress"><div class="wizard-progress-fill"></div></div>
+
+        <div class="wizard-body">
+          
+          <!-- Step 1 -->
+          <div class="wizard-step active" data-field="gender">
+            <h3>What is your gender?</h3>
+            <div class="wizard-options">
+              <div class="wizard-option" data-value="male">
+                <div class="wizard-option-icon">👨</div>
+                <div class="wizard-option-label">Male</div>
+              </div>
+              <div class="wizard-option" data-value="female">
+                <div class="wizard-option-icon">👩</div>
+                <div class="wizard-option-label">Female</div>
+              </div>
+              <div class="wizard-option" data-value="transgender">
+                <div class="wizard-option-icon">🏳️‍⚧️</div>
+                <div class="wizard-option-label">Transgender</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="wizard-step" data-field="age">
+            <h3>What is your age?</h3>
+            <div style="max-width:300px; margin:0 auto;">
+              <input type="number" class="input input-lg" placeholder="e.g. 25" style="text-align:center;">
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="wizard-step" data-field="occupation">
+            <h3>What is your current occupation?</h3>
+            <div class="wizard-options" data-multi="true">
+              <div class="wizard-option" data-value="student">
+                <div class="wizard-option-icon">📚</div>
+                <div class="wizard-option-label">Student</div>
+              </div>
+              <div class="wizard-option" data-value="farmer">
+                <div class="wizard-option-icon">🌾</div>
+                <div class="wizard-option-label">Farmer</div>
+              </div>
+              <div class="wizard-option" data-value="business">
+                <div class="wizard-option-icon">💼</div>
+                <div class="wizard-option-label">Business Owner</div>
+              </div>
+              <div class="wizard-option" data-value="unemployed">
+                <div class="wizard-option-icon">🔍</div>
+                <div class="wizard-option-label">Unemployed</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live Match Info -->
+          <div class="live-match-box">
+            ✨ <span id="matchCount">3,500</span> schemes currently match your profile!
+          </div>
+        </div>
+
+        <div class="wizard-footer">
+          <button class="btn btn-ghost" id="wizardPrev" style="display:none;">← Back</button>
+          <button class="btn btn-primary" id="wizardNext" style="margin-left:auto;">Next →</button>
+        </div>
+      </div>
+
+      <!-- RESULTS SECTION (Shown via JS) -->
+      <div id="eligibilityResults">
+        <div style="text-align:center; margin-bottom:var(--space-8);">
+          <div class="badge badge-success" style="font-size:var(--text-lg); padding:var(--space-2) var(--space-4); margin-bottom:var(--space-4);">Analysis Complete ✓</div>
+          <h2>Great news! You are eligible for 12 schemes.</h2>
+          <p>Based on your profile, we've ranked these by highest potential benefit.</p>
+        </div>
+        
+        <div style="display:flex; justify-content:center; gap:var(--space-4);">
+          <a href="search.html" class="btn btn-primary btn-lg">View My Matched Schemes</a>
+          <a href="dashboard.html" class="btn btn-secondary btn-lg">Save Profile</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

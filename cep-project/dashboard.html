@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — myScheme</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">m</div>
+        <div class="nav-logo-text"><span class="nav-logo-title">myScheme</span></div>
+      </a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link active" href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions" style="display:flex; align-items:center; gap:var(--space-2);">
+        <div style="width:36px; height:36px; background:var(--color-primary); color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold;">RK</div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="dashboard-header">
+    <div class="container">
+      <h1>Welcome back, Ramesh!</h1>
+      <p>Here is a summary of your applications and saved schemes.</p>
+      <!-- Dashboard Search -->
+      <div class="dashboard-search-area" style="position:relative;" id="dashSearchContainer">
+        <input type="text" class="dashboard-search-input" id="dashSearchInput" placeholder="Search your saved schemes, applications..." aria-label="Search dashboard">
+        <button class="dashboard-search-btn" id="dashSearchBtn">🔍 Search</button>
+        <div class="dashboard-search-results" id="dashSearchResults"></div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container dashboard-layout" id="dashboardPage">
+    <aside class="dash-nav">
+      <button class="dash-tab-btn active" data-tab="tab-overview">Overview</button>
+      <button class="dash-tab-btn" data-tab="tab-applications">My Applications</button>
+      <button class="dash-tab-btn" data-tab="tab-saved">Saved Schemes (3)</button>
+      <button class="dash-tab-btn" data-tab="tab-profile">Profile & Documents</button>
+      <button class="dash-tab-btn" data-tab="tab-settings">Settings</button>
+    </aside>
+
+    <div class="dash-content">
+      
+      <!-- Overview Tab -->
+      <div class="dash-tab-panel active" id="tab-overview">
+        <h2>Dashboard Overview</h2>
+        <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:var(--space-4); margin-bottom:var(--space-8);">
+          <div class="stat-card">
+            <div class="stat-value">2</div>
+            <div class="stat-label">Active Applications</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-value">3</div>
+            <div class="stat-label">Saved Schemes</div>
+          </div>
+          <div class="stat-card stat-card-success">
+            <div class="stat-value">1</div>
+            <div class="stat-label">Approved Benefits</div>
+          </div>
+        </div>
+
+        <h3>Recent Activity</h3>
+        <div class="app-card">
+          <div class="app-info">
+            <h4>PM-KISAN Samman Nidhi Yojana</h4>
+            <p>Applied on: Oct 12, 2026</p>
+          </div>
+          <div class="app-status">
+            <span class="status-badge status-approved">Approved</span>
+            <div style="font-size:10px; color:var(--color-gray-500);">Next installment in 3 days</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Applications Tab -->
+      <div class="dash-tab-panel" id="tab-applications">
+        <h2>My Applications</h2>
+        
+        <div class="app-card">
+          <div class="app-info">
+            <h4>PM-KISAN Samman Nidhi Yojana</h4>
+            <p>Applied on: Oct 12, 2026 | ID: APP-982736</p>
+          </div>
+          <div class="app-status">
+            <span class="status-badge status-approved">Approved</span>
+            <button class="btn btn-sm btn-ghost" style="display:block; margin-top:var(--space-2);">View Details</button>
+          </div>
+        </div>
+
+        <div class="app-card">
+          <div class="app-info">
+            <h4>MUDRA Loan (Shishu)</h4>
+            <p>Applied on: Nov 01, 2026 | ID: APP-109283</p>
+          </div>
+          <div class="app-status">
+            <span class="status-badge status-pending">Under Review</span>
+            <button class="btn btn-sm btn-ghost" style="display:block; margin-top:var(--space-2);">Track Status</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saved Tab -->
+      <div class="dash-tab-panel" id="tab-saved">
+        <h2>Saved Schemes</h2>
+        <p>You have 3 saved schemes. Compare them or apply when you're ready.</p>
+        
+        <div class="saved-scheme-card">
+          <div>
+            <h4 style="margin-bottom:var(--space-1);">PM Awas Yojana (Urban)</h4>
+            <span class="badge badge-primary">Housing</span>
+          </div>
+          <a href="scheme-detail.html" class="btn btn-primary btn-sm">Apply</a>
+        </div>
+        
+        <div class="saved-scheme-card">
+          <div>
+            <h4 style="margin-bottom:var(--space-1);">Ayushman Bharat PM-JAY</h4>
+            <span class="badge badge-primary">Healthcare</span>
+          </div>
+          <a href="scheme-detail.html" class="btn btn-primary btn-sm">Apply</a>
+        </div>
+
+        <div class="saved-scheme-card">
+          <div>
+            <h4 style="margin-bottom:var(--space-1);">National Scholarship Portal</h4>
+            <span class="badge badge-primary">Education</span>
+          </div>
+          <a href="scheme-detail.html" class="btn btn-primary btn-sm">Apply</a>
+        </div>
+      </div>
+
+      <!-- Profile Tab -->
+      <div class="dash-tab-panel" id="tab-profile">
+        <h2>Profile & Documents</h2>
+        <p>Keep your profile updated for better AI scheme recommendations.</p>
+        
+        <div class="profile-card">
+          <h4 style="margin-bottom:var(--space-4);">Personal Info</h4>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:var(--space-4);">
+            <div>
+              <label style="font-size:12px; color:var(--color-gray-500);">Full Name</label>
+              <div style="font-weight:600;">Ramesh Kumar</div>
+            </div>
+            <div>
+              <label style="font-size:12px; color:var(--color-gray-500);">State</label>
+              <div style="font-weight:600;">Uttar Pradesh</div>
+            </div>
+            <div>
+              <label style="font-size:12px; color:var(--color-gray-500);">Email</label>
+              <div style="font-weight:600;">ramesh@example.com</div>
+            </div>
+            <div>
+              <label style="font-size:12px; color:var(--color-gray-500);">Aadhaar</label>
+              <div style="font-weight:600;">XXXX-XXXX-1234</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Settings Tab -->
+      <div class="dash-tab-panel" id="tab-settings">
+        <h2>Settings</h2>
+        <p>Manage your notifications and preferences.</p>
+        <div style="margin-top:var(--space-6);">
+          <label style="display:flex; align-items:center; gap:var(--space-3); margin-bottom:var(--space-4); cursor:pointer;">
+            <input type="checkbox" checked> Email notifications for scheme updates
+          </label>
+          <label style="display:flex; align-items:center; gap:var(--space-3); margin-bottom:var(--space-4); cursor:pointer;">
+            <input type="checkbox" checked> SMS alerts for application status
+          </label>
+          <label style="display:flex; align-items:center; gap:var(--space-3); cursor:pointer;">
+            <input type="checkbox"> Weekly scheme recommendations
+          </label>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

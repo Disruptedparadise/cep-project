@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search Schemes — myScheme</title>
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/homepage.css">
+  <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <div class="nav-logo-icon">m</div>
+        <div class="nav-logo-text">
+          <span class="nav-logo-title">myScheme</span>
+        </div>
+      </a>
+      <ul class="nav-menu">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link active" href="search.html">Search</a></li>
+        <li class="nav-item"><a class="nav-link" href="eligibility.html">Eligibility</a></li>
+        <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="dashboard.html" class="btn btn-primary btn-sm">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="search-header">
+    <div class="container search-header-content">
+      <h1>Find the Right Government Scheme</h1>
+      <div class="page-search-wrapper">
+        <div class="search-icon">🔍</div>
+        <input type="text" class="page-search-input" placeholder="e.g. 'loans for small business in Maharashtra'" value="loans for small business">
+        <button class="search-submit">Search</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container search-layout" id="searchPage">
+    <!-- Filters Sidebar -->
+    <aside class="search-sidebar">
+      <div class="filter-section">
+        <h3>Filters <span class="badge badge-primary" id="clearFiltersBtn">Clear</span></h3>
+        
+        <div class="filter-group">
+          <h4>Category</h4>
+          <div class="filter-chips" data-filter-group="category">
+            <span class="filter-chip" data-filter="business-msme">Business & MSME</span>
+            <span class="filter-chip" data-filter="education">Education</span>
+            <span class="filter-chip" data-filter="agriculture">Agriculture</span>
+            <span class="filter-chip" data-filter="healthcare">Healthcare</span>
+            <span class="filter-chip" data-filter="social-welfare">Social Welfare</span>
+            <span class="filter-chip" data-filter="skills-employment">Skills & Employment</span>
+            <span class="filter-chip" data-filter="banking-financial">Banking & Financial</span>
+            <span class="filter-chip" data-filter="housing">Housing</span>
+            <span class="filter-chip" data-filter="women-child">Women & Child</span>
+            <span class="filter-chip" data-filter="sports-culture">Sports & Culture</span>
+            <span class="filter-chip" data-filter="science-it">Science & IT</span>
+            <span class="filter-chip" data-filter="transport-infra">Transport & Infra</span>
+            <span class="filter-chip" data-filter="travel-tourism">Travel & Tourism</span>
+            <span class="filter-chip" data-filter="utility-sanitation">Utility & Sanitation</span>
+            <span class="filter-chip" data-filter="public-safety">Public Safety</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>State</h4>
+          <div class="filter-chips" data-filter-group="state">
+            <span class="filter-chip" data-filter="central-govt">Central Govt</span>
+            <span class="filter-chip" data-filter="maharashtra">Maharashtra</span>
+            <span class="filter-chip" data-filter="gujarat">Gujarat</span>
+            <span class="filter-chip" data-filter="uttar-pradesh">Uttar Pradesh</span>
+            <span class="filter-chip" data-filter="karnataka">Karnataka</span>
+            <span class="filter-chip" data-filter="tamil-nadu">Tamil Nadu</span>
+            <span class="filter-chip" data-filter="rajasthan">Rajasthan</span>
+            <span class="filter-chip" data-filter="haryana">Haryana</span>
+            <span class="filter-chip" data-filter="bihar">Bihar</span>
+            <span class="filter-chip" data-filter="kerala">Kerala</span>
+            <span class="filter-chip" data-filter="punjab">Punjab</span>
+            <span class="filter-chip" data-filter="odisha">Odisha</span>
+            <span class="filter-chip" data-filter="west-bengal">West Bengal</span>
+            <span class="filter-chip" data-filter="telangana">Telangana</span>
+            <span class="filter-chip" data-filter="andhra-pradesh">Andhra Pradesh</span>
+            <span class="filter-chip" data-filter="madhy-pradesh">Madhya Pradesh</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Target Group</h4>
+          <div class="filter-chips" data-filter-group="target">
+            <span class="filter-chip" data-filter="women">Women</span>
+            <span class="filter-chip" data-filter="sc-st">SC/ST</span>
+            <span class="filter-chip" data-filter="entrepreneurs">Entrepreneurs</span>
+            <span class="filter-chip" data-filter="students">Students</span>
+            <span class="filter-chip" data-filter="farmers">Farmers</span>
+            <span class="filter-chip" data-filter="senior-citizens">Senior Citizens</span>
+            <span class="filter-chip" data-filter="youth">Youth</span>
+            <span class="filter-chip" data-filter="street-vendors">Street Vendors</span>
+            <span class="filter-chip" data-filter="minorities">Minorities</span>
+            <span class="filter-chip" data-filter="pwds">Persons with Disabilities</span>
+          </div>
+        </div>
+
+        <div class="filter-group">
+          <h4>Benefit Type</h4>
+          <div class="filter-chips" data-filter-group="benefit">
+            <span class="filter-chip" data-filter="subsidy">Subsidy</span>
+            <span class="filter-chip" data-filter="loan">Loan</span>
+            <span class="filter-chip" data-filter="scholarship">Scholarship</span>
+            <span class="filter-chip" data-filter="insurance">Insurance</span>
+            <span class="filter-chip" data-filter="pension">Pension</span>
+            <span class="filter-chip" data-filter="direct-benefit">Direct Benefit</span>
+            <span class="filter-chip" data-filter="training">Training</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Results Area -->
+    <section class="search-results-area">
+      <div class="results-header">
+        <div class="results-count"><span id="resultsCount">24</span> schemes found</div>
+        <div class="results-controls">
+          <select class="sort-select" id="sortSelect">
+            <option value="relevance">Sort by: Relevance</option>
+            <option value="popular">Most Popular</option>
+            <option value="rating">Highest Rated</option>
+            <option value="deadline">Approaching Deadline</option>
+          </select>
+          <div class="view-toggles">
+            <button class="view-toggle-btn active" data-view="grid">⊞</button>
+            <button class="view-toggle-btn" data-view="list">☰</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scheme-results-grid" id="schemeResults">
+
+        <!-- 1. PMEGP -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="business-msme" data-state="central-govt" data-target="entrepreneurs,youth" data-benefit="subsidy,loan" data-rating="4.6" data-popular="1200000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFFBEB;color:#D97706;">💼</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of MSME</div>
+                <div class="ministry-dept">Central Govt</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PMEGP (Prime Minister's Employment Generation Programme)</h3>
+            <p class="scheme-summary">Credit-linked subsidy program aimed at generating self-employment opportunities through establishment of micro-enterprises across India.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Subsidy</span>
+              <span class="chip">Loan</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>⭐ 4.6</span>
+              <span>👥 1.2M</span>
+            </div>
+            <span class="apply-link">Details →</span>
+          </div>
+        </a>
+
+        <!-- 2. Mahila Udyam Nidhi Scheme -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="business-msme" data-state="maharashtra" data-target="women,entrepreneurs" data-benefit="loan" data-rating="4.3" data-popular="500000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👩</div>
+              <div class="ministry-info">
+                <div class="ministry-name">State Govt</div>
+                <div class="ministry-dept">Maharashtra</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark saved" aria-label="Bookmark">♥</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Mahila Udyam Nidhi Scheme</h3>
+            <p class="scheme-summary">Financial assistance up to Rs 10 Lakhs to women entrepreneurs to set up new projects in tiny/small scale sector in Maharashtra.</p>
+            <div class="scheme-card-tags">
+              <span class="chip">Women</span>
+              <span class="chip">State</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>⭐ 4.3</span>
+              <span>👥 500K</span>
+            </div>
+            <span class="apply-link">Details →</span>
+          </div>
+        </a>
+
+        <!-- 3. Stand-Up India -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="business-msme" data-state="central-govt" data-target="women,sc-st,entrepreneurs" data-benefit="loan" data-rating="4.6" data-popular="780000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👥</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Stand-Up India</h3>
+            <p class="scheme-summary">Financing SC/ST and Women Entrepreneurs by facilitating bank loans for setting up greenfield projects in manufacturing, services, trading sectors and activities allied to agriculture.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Business & Entrepreneurship</span>
+              <span class="chip">Finance</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 For Entrepreneurs</span>
+              <span>⭐ 4.6</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 4. Pradhan Mantri Suraksha Bima Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="banking-financial" data-state="central-govt" data-target="youth" data-benefit="insurance" data-rating="4.5" data-popular="3400000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FCE7F3;color:#EC4899;">🏥</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Pradhan Mantri Suraksha Bima Yojana</h3>
+            <p class="scheme-summary">An Accident Insurance Scheme offering accidental death and disability cover for bank account holders. Provides protection against death or disability on account of an accident.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Insurance</span>
+              <span class="chip">Banking & Financial Services</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 All Bank Holders</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 5. Post Matric Scholarship for ST Students -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="education" data-state="central-govt" data-target="students,sc-st" data-benefit="scholarship" data-rating="4.4" data-popular="890000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#EEF2FF;color:#6366F1;">📚</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Tribal Affairs</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Post Matric Scholarship for Scheduled Tribe Students</h3>
+            <p class="scheme-summary">A centrally sponsored scheme for ST students pursuing higher education starting from class XI to Post Graduation courses in India with financial assistance.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Education & Learning</span>
+              <span class="chip">Scholarship</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 ST Students</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 6. Financial Assistance for Marriage of Daughters -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="women-child" data-state="central-govt" data-target="women,minorities" data-benefit="direct-benefit" data-rating="4.5" data-popular="320000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👩</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Min. of Women & Child Dev.</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark saved" aria-label="Bookmark">♥</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Financial Assistance for Marriage of Daughters</h3>
+            <p class="scheme-summary">A welfare scheme providing financial assistance to poor widows for performing marriage of their daughters and to guardians of orphan girls.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Women and Child</span>
+              <span class="chip">Social Welfare</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Widows & Orphans</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 7. Skilled Youth Startup Scheme -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="skills-employment" data-state="sikkim" data-target="youth,entrepreneurs" data-benefit="loan,training" data-rating="4.3" data-popular="180000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FEF3C7;color:#F59E0B;">🎯</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Skill Dev.</div>
+                <div class="ministry-dept">Government of Sikkim</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Skilled Youth Startup Scheme</h3>
+            <p class="scheme-summary">A scheme for educated unemployed youth in Sikkim to set up enterprises through loans with back-ended financial subsidy assistance and skill-based training.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Skills & Employment</span>
+              <span class="chip">StartUp</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Unemployed Youth</span>
+              <span>⭐ 4.3</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 8. Old Age Samman Allowance -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="social-welfare" data-state="haryana" data-target="senior-citizens" data-benefit="pension" data-rating="4.4" data-popular="420000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">👴</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Department of Social Justice</div>
+                <div class="ministry-dept">Government of Haryana</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Old Age Samman Allowance</h3>
+            <p class="scheme-summary">A social security scheme providing a pension of ₹3,000/month to senior citizens (60+ years) who are unable to sustain themselves with their own resources in Haryana.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Social Welfare</span>
+              <span class="chip">Senior Citizen</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Senior Citizens</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 9. PM-KISAN Samman Nidhi Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="agriculture" data-state="central-govt" data-target="farmers" data-benefit="direct-benefit" data-rating="4.5" data-popular="11000000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">🌾</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Agriculture</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM-KISAN Samman Nidhi Yojana</h3>
+            <p class="scheme-summary">Direct income support of ₹6,000 per year (in 3 equal instalments) to small and marginal farmer families with combined landholding up to 2 hectares.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Agriculture</span>
+              <span class="chip">Direct Benefit Transfer</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Small & Marginal Farmers</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 10. MUDRA Loan (Shishu) -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="banking-financial" data-state="central-govt" data-target="entrepreneurs,youth,minorities" data-benefit="loan" data-rating="4.4" data-popular="5600000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFFBEB;color:#D97706;">🏦</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>MUDRA Loan (Shishu)</h3>
+            <p class="scheme-summary">Provides loans up to ₹50,000 to micro-enterprises and individuals for income-generating activities in manufacturing, trading, and services sectors.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Banking & Financial</span>
+              <span class="chip">Loan</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Micro-Entrepreneurs</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 11. PM Awas Yojana (Urban) -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="housing" data-state="central-govt" data-target="women,minorities,pwds" data-benefit="subsidy" data-rating="4.5" data-popular="2300000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFF7ED;color:#EA580C;">🏠</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Housing & Urban Affairs</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM Awas Yojana (Urban)</h3>
+            <p class="scheme-summary">Housing for All mission providing central assistance to States/UTs for constructing houses for the urban poor, with interest subsidy on home loans.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Housing</span>
+              <span class="chip">Subsidy</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Urban Poor</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 12. Ayushman Bharat PM-JAY -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="healthcare" data-state="central-govt" data-target="women,senior-citizens,minorities,pwds" data-benefit="insurance" data-rating="4.7" data-popular="7800000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FCE7F3;color:#EC4899;">🏥</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Health</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Ayushman Bharat Pradhan Mantri Jan Arogya Yojana</h3>
+            <p class="scheme-summary">World's largest health insurance scheme providing ₹5 lakh per family per year for secondary and tertiary care hospitalization to poor and vulnerable families.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Healthcare</span>
+              <span class="chip">Insurance</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 All Vulnerable Families</span>
+              <span>⭐ 4.7</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 13. PM Kisan Man Dhan Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="agriculture" data-state="central-govt" data-target="farmers,senior-citizens" data-benefit="pension" data-rating="4.2" data-popular="340000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">👨‍🌾</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Agriculture</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM Kisan Man Dhan Yojana</h3>
+            <p class="scheme-summary">A pension scheme for small and marginal farmers providing a minimum fixed pension of ₹3,000 per month after attaining 60 years of age.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Agriculture</span>
+              <span class="chip">Pension</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Small Farmers</span>
+              <span>⭐ 4.2</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 14. Pradhan Mantri Kaushal Vikas Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="skills-employment" data-state="central-govt" data-target="youth,students" data-benefit="training" data-rating="4.3" data-popular="2600000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FEF3C7;color:#F59E0B;">🎯</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Skill Development</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Pradhan Mantri Kaushal Vikas Yojana</h3>
+            <p class="scheme-summary">Flagship skill training scheme for Indian youth to enable them to take up industry-relevant skill training and secure a livelihood.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Skills & Employment</span>
+              <span class="chip">Training</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Indian Youth</span>
+              <span>⭐ 4.3</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 15. National Scholarship Portal -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="education" data-state="central-govt" data-target="students,minorities,sc-st,pwds" data-benefit="scholarship" data-rating="4.4" data-popular="1500000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#EEF2FF;color:#6366F1;">🎓</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Education</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>National Scholarship Portal (Central Sector Scheme)</h3>
+            <p class="scheme-summary">Merit-cum-means scholarship for college and university students whose family income is less than ₹8 Lakh per annum, covering tuition and maintenance allowance.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Education & Learning</span>
+              <span class="chip">Scholarship</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Eligible Students</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 16. PM Jan Dhan Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="banking-financial" data-state="central-govt" data-target="women,youth,minorities" data-benefit="insurance" data-rating="4.6" data-popular="45000000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">🏦</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Pradhan Mantri Jan Dhan Yojana</h3>
+            <p class="scheme-summary">National mission for financial inclusion ensuring access to banking services, insurance, and pension for all unbanked citizens through zero-balance accounts.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Banking & Financial</span>
+              <span class="chip">Insurance</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 All Citizens</span>
+              <span>⭐ 4.6</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 17. Beti Bachao Beti Padhao -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="women-child" data-state="central-govt" data-target="women,students" data-benefit="direct-benefit" data-rating="4.5" data-popular="890000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">👧</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Min. of Women & Child Dev.</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Beti Bachao Beti Padhao</h3>
+            <p class="scheme-summary">National initiative addressing declining child sex ratio and promoting education, survival, and empowerment of the girl child across India.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Women and Child</span>
+              <span class="chip">Education</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Girl Children</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 18. PM SVANidhi Scheme -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="business-msme" data-state="central-govt" data-target="street-vendors,entrepreneurs,minorities" data-benefit="loan" data-rating="4.4" data-popular="1200000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFFBEB;color:#D97706;">🛵</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Housing & Urban Affairs</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM Street Vendor's AtmaNirbhar Nidhi (PM SVANidhi)</h3>
+            <p class="scheme-summary">Micro-credit facility providing collateral-free working capital loans of up to ₹50,000 to street vendors to restart their businesses post-COVID.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Business & MSME</span>
+              <span class="chip">Loan</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Street Vendors</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 19. PM Fasal Bima Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="agriculture" data-state="central-govt" data-target="farmers" data-benefit="insurance,subsidy" data-rating="4.3" data-popular="3400000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#ECFDF5;color:#059669;">🌾</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Agriculture</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Pradhan Mantri Fasal Bima Yojana</h3>
+            <p class="scheme-summary">Crop insurance scheme providing financial support to farmers suffering crop loss/damage due to natural calamities, pests, and diseases at affordable premiums.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Agriculture</span>
+              <span class="chip">Insurance</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 All Farmers</span>
+              <span>⭐ 4.3</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 20. Ambedkar Post Matric Scholarship -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="education" data-state="central-govt" data-target="students,sc-st" data-benefit="scholarship" data-rating="4.2" data-popular="620000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#EEF2FF;color:#6366F1;">📖</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Social Justice</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Ambedkar Post Matric Scholarship for SC Students</h3>
+            <p class="scheme-summary">Centrally sponsored scholarship providing financial assistance to Scheduled Caste students pursuing post-matric education in recognized institutions in India.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Education</span>
+              <span class="chip">Scholarship</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 SC Students</span>
+              <span>⭐ 4.2</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 21. Startup India Seed Fund -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="business-msme" data-state="central-govt" data-target="entrepreneurs,youth,students" data-benefit="subsidy,loan" data-rating="4.5" data-popular="450000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFFBEB;color:#D97706;">🚀</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Commerce & Industry</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>Startup India Seed Fund Scheme</h3>
+            <p class="scheme-summary">Financial assistance to startups for proof of concept, prototype development, product trials, market entry, and commercialization through seed funding.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Business & Entrepreneurship</span>
+              <span class="chip">StartUp</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Early-Stage Startups</span>
+              <span>⭐ 4.5</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 22. PM Garib Kalyan Anna Yojana -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="social-welfare" data-state="central-govt" data-target="women,senior-citizens,minorities,pwds" data-benefit="direct-benefit" data-rating="4.6" data-popular="80000000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#F3E8FF;color:#8B5CF6;">🍚</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Finance</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM Garib Kalyan Anna Yojana</h3>
+            <p class="scheme-summary">Food security welfare scheme providing 5 kg of free food grains per person per month to over 80 crore beneficiaries under the National Food Security Act.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Social Welfare</span>
+              <span class="chip">Food Security</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 NFSA Beneficiaries</span>
+              <span>⭐ 4.6</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 23. National Fellowship for Higher Education -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="education" data-state="central-govt" data-target="students,sc-st" data-benefit="scholarship" data-rating="4.1" data-popular="98000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#EEF2FF;color:#6366F1;">🎓</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Social Justice</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>National Fellowship for Higher Education (NFHE)</h3>
+            <p class="scheme-summary">A scholarship scheme providing fellowships to Scheduled Caste students for pursuing M.Phil and PhD degrees in sciences, humanities, and social sciences.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Education</span>
+              <span class="chip">Scholarship</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 SC Research Scholars</span>
+              <span>⭐ 4.1</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+        <!-- 24. PM Awas Yojana (Gramin) -->
+        <a href="scheme-detail.html" class="scheme-card" data-category="housing" data-state="central-govt" data-target="women,minorities,pwds" data-benefit="subsidy,direct-benefit" data-rating="4.4" data-popular="1800000">
+          <div class="scheme-card-header">
+            <div class="scheme-card-ministry">
+              <div class="ministry-avatar" style="background:#FFF7ED;color:#EA580C;">🏡</div>
+              <div class="ministry-info">
+                <div class="ministry-name">Ministry of Rural Development</div>
+                <div class="ministry-dept">Government of India</div>
+              </div>
+            </div>
+            <button class="scheme-card-bookmark" aria-label="Bookmark">♡</button>
+          </div>
+          <div class="scheme-card-body">
+            <h3>PM Awas Yojana (Gramin)</h3>
+            <p class="scheme-summary">Housing scheme for the rural poor providing financial assistance of ₹1.20 Lakh in plain areas and ₹1.30 Lakh in hilly/difficult areas for house construction.</p>
+            <div class="scheme-card-tags">
+              <span class="badge badge-success">Verified</span>
+              <span class="chip">Housing</span>
+              <span class="chip">Rural Development</span>
+            </div>
+          </div>
+          <div class="scheme-card-footer">
+            <div class="scheme-card-meta">
+              <span>👥 Rural BPL Families</span>
+              <span>⭐ 4.4</span>
+            </div>
+            <span class="apply-link">Apply →</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+/* ============================================
+   myScheme — Eligibility Wizard Styles
+   ============================================ */
+
+.eligibility-page {
+  background: var(--color-gray-50);
+  min-height: calc(100vh - var(--nav-height));
+  padding: var(--space-10) 0;
+}
+
+[data-theme="dark"] .eligibility-page {
+  background: var(--color-gray-950);
+}
+
+.wizard-container {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--color-white);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-xl);
+  overflow: hidden;
+}
+
+[data-theme="dark"] .wizard-container {
+  background: var(--color-gray-800);
+}
+
+/* Header */
+.wizard-header {
+  padding: var(--space-6) var(--space-8);
+  background: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-light));
+  color: white;
+  text-align: center;
+}
+
+[data-theme="dark"] .wizard-header {
+  background: linear-gradient(135deg, #1B2A4A, #2C3F6B);
+}
+
+.wizard-header h2 {
+  font-size: var(--text-2xl);
+  color: white;
+  margin-bottom: var(--space-2);
+}
+
+.wizard-header p {
+  color: rgba(255,255,255,0.8);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+/* Progress Bar */
+.wizard-progress {
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  width: 100%;
+}
+.wizard-progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  width: 0%;
+  transition: width var(--transition-slow);
+}
+
+/* Body */
+.wizard-body {
+  padding: var(--space-8);
+  min-height: 400px;
+  position: relative;
+}
+
+[data-theme="dark"] .wizard-body {
+  background: var(--color-gray-800);
+}
+
+.wizard-step {
+  display: none;
+  animation: fadeIn 0.4s ease;
+}
+.wizard-step.active {
+  display: block;
+}
+
+.wizard-step h3 {
+  font-size: var(--text-xl);
+  margin-bottom: var(--space-6);
+  text-align: center;
+}
+
+[data-theme="dark"] .wizard-step h3 {
+  color: var(--color-gray-100);
+}
+
+/* Options */
+.wizard-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-4);
+}
+
+.wizard-option {
+  border: 2px solid var(--color-gray-200);
+  border-radius: var(--radius-xl);
+  padding: var(--space-4);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  background: var(--color-white);
+}
+
+[data-theme="dark"] .wizard-option {
+  border-color: var(--color-gray-700);
+  background: var(--color-gray-800);
+}
+
+.wizard-option:hover {
+  border-color: var(--color-primary-300);
+  background: var(--color-primary-50);
+}
+
+[data-theme="dark"] .wizard-option:hover {
+  border-color: var(--color-primary);
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.wizard-option.selected {
+  border-color: var(--color-primary);
+  background: var(--color-primary-50);
+  box-shadow: 0 0 0 1px var(--color-primary);
+}
+
+[data-theme="dark"] .wizard-option.selected {
+  background: rgba(255, 107, 53, 0.15);
+  border-color: var(--color-primary);
+}
+
+.wizard-option-icon {
+  font-size: 32px;
+  margin-bottom: var(--space-2);
+}
+.wizard-option-label {
+  font-weight: 600;
+  font-size: var(--text-sm);
+  color: var(--color-gray-800);
+}
+
+[data-theme="dark"] .wizard-option-label {
+  color: var(--color-gray-200);
+}
+
+/* Live Match Counter */
+.live-match-box {
+  margin-top: var(--space-8);
+  padding: var(--space-4);
+  background: var(--color-success-bg);
+  border: 1px solid #A7F3D0;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  color: var(--color-success);
+  font-weight: 600;
+}
+
+[data-theme="dark"] .live-match-box {
+  background: rgba(5, 150, 105, 0.15);
+  border-color: rgba(5, 150, 105, 0.3);
+  color: var(--color-accent-light);
+}
+
+/* Footer / Nav */
+.wizard-footer {
+  padding: var(--space-4) var(--space-8);
+  border-top: 1px solid var(--color-gray-100);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-gray-50);
+}
+
+[data-theme="dark"] .wizard-footer {
+  background: var(--color-gray-900);
+  border-top-color: var(--color-gray-700);
+}
+
+/* Results Section (Hidden initially) */
+#eligibilityResults {
+  display: none;
+  animation: slideInRight 0.5s ease;
+}
+
+[data-theme="dark"] #eligibilityResults h2 {
+  color: var(--color-gray-100);
+}
+
+[data-theme="dark"] #eligibilityResults p {
+  color: var(--color-gray-400);
+}
+
+@media (max-width: 640px) {
+  .wizard-body { padding: var(--space-4); }
+  .wizard-options { grid-template-columns: 1fr; }
+}
